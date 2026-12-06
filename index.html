@@ -1,0 +1,1023 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandhya & Anshul | A Divine Wedding</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Italianno&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Tiro+Devanagari+Hindi&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --wine:#260d1b;
+ --wine2:#421629;
+ --gold:#d9b574;
+ --gold2:#f5dfad;
+ --cream:#f8eddb;
+ --muted:#d5c0a6;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:var(--wine);
+ color:var(--cream);
+ font-family:'Cormorant Garamond',serif;
+ overflow-x:hidden;
+}
+
+button{font-family:inherit;cursor:pointer}
+
+.page-border{
+ position:fixed;
+ inset:9px;
+ border:1px solid #d9b57445;
+ z-index:50;
+ pointer-events:none;
+}
+
+.gold-text{color:var(--gold2)}
+
+.eyebrow{
+ font:10px 'Cinzel',serif;
+ letter-spacing:5px;
+ color:var(--gold);
+ text-transform:uppercase;
+}
+
+.script{
+ font-family:'Great Vibes',cursive;
+ font-weight:400;
+}
+
+.serif{
+ font-family:'Bodoni Moda',serif;
+}
+
+.hindi{
+ font-family:'Tiro Devanagari Hindi',serif;
+}
+
+.gold-line{
+ width:85px;
+ height:1px;
+ background:var(--gold);
+ margin:24px auto;
+}
+
+/* OPENING */
+
+.opening{
+ min-height:100svh;
+ position:relative;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ flex-direction:column;
+ text-align:center;
+ padding:80px 20px 45px;
+ overflow:hidden;
+ background:
+ radial-gradient(ellipse at center,#673044 0%,#381426 45%,#170813 100%);
+}
+
+.opening:before,.opening:after{
+ content:"";
+ position:absolute;
+ width:330px;
+ height:330px;
+ border:1px solid #d9b57424;
+ border-radius:50%;
+ pointer-events:none;
+}
+
+.opening:after{
+ width:430px;height:430px;
+}
+
+.opening-top{
+ position:absolute;
+ top:45px;
+ z-index:3;
+}
+
+.temple{
+ width:min(380px,88vw);
+ height:465px;
+ position:relative;
+ border:2px solid var(--gold);
+ border-radius:190px 190px 4px 4px;
+ padding:10px;
+ box-shadow:0 0 35px #d9b57430;
+}
+
+.temple-inner{
+ height:100%;
+ position:relative;
+ overflow:hidden;
+ border:1px solid #d9b57488;
+ border-radius:180px 180px 2px 2px;
+ background:
+ radial-gradient(ellipse at center,#a86d50 0%,#5b293b 42%,#240c19 100%);
+}
+
+.temple-light{
+ position:absolute;
+ width:230px;
+ height:230px;
+ left:50%;top:42%;
+ transform:translate(-50%,-50%);
+ background:#f7d48c;
+ border-radius:50%;
+ filter:blur(95px);
+ opacity:.35;
+ animation:lightPulse 4s infinite alternate;
+}
+
+@keyframes lightPulse{
+ from{opacity:.18;transform:translate(-50%,-50%) scale(.8)}
+ to{opacity:.4;transform:translate(-50%,-50%) scale(1.25)}
+}
+
+.deity{
+ position:absolute;
+ inset:0;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:20px;
+}
+
+.om{
+ font-size:43px;
+ color:var(--gold2);
+ text-shadow:0 0 25px #f5d99a;
+}
+
+.deity h2{
+ font:17px 'Tiro Devanagari Hindi',serif;
+ margin:17px 0;
+ color:#ffe9bb;
+}
+
+.deity p{
+ font:italic 17px 'Cormorant Garamond',serif;
+ line-height:1.7;
+ color:#f5dfc4;
+}
+
+.lotus{
+ font-size:27px;
+ color:var(--gold);
+ margin-top:18px;
+}
+
+.door{
+ position:absolute;
+ top:0;
+ width:50%;
+ height:100%;
+ z-index:4;
+ border:2px solid #e5c27c;
+ background:
+ repeating-linear-gradient(90deg,transparent 0 22px,#f6d58a19 23px 25px),
+ linear-gradient(90deg,#32101e,#8b493a 50%,#43182a);
+ transition:transform 2.4s cubic-bezier(.72,0,.15,1);
+}
+
+.door:before{
+ content:"";
+ position:absolute;
+ inset:12px;
+ border:1px solid #e8c77d;
+}
+
+.door:after{
+ content:"✥";
+ position:absolute;
+ top:45%;
+ color:#f8dc9b;
+ font-size:45px;
+ text-shadow:0 0 18px #f9cf79;
+}
+
+.left-door{
+ left:0;
+ transform-origin:left center;
+ border-radius:180px 0 0 0;
+}
+
+.right-door{
+ right:0;
+ transform-origin:right center;
+ border-radius:0 180px 0 0;
+}
+
+.left-door:after{right:13px}
+.right-door:after{left:13px}
+
+.handle{
+ position:absolute;
+ width:11px;height:11px;
+ border-radius:50%;
+ background:#ffe8aa;
+ top:51%;
+ box-shadow:0 0 14px #f6d68e;
+}
+.left-door .handle{right:12px}
+.right-door .handle{left:12px}
+
+.opened .left-door{transform:perspective(1000px) rotateY(-110deg)}
+.opened .right-door{transform:perspective(1000px) rotateY(110deg)}
+
+.open-button{
+ margin-top:30px;
+ padding:15px 34px;
+ border:1px solid var(--gold);
+ background:linear-gradient(135deg,#8e5939,#42182a);
+ color:#ffebc7;
+ font:11px 'Cinzel',serif;
+ letter-spacing:3px;
+ box-shadow:0 0 25px #d9b57430;
+ transition:.3s;
+ z-index:6;
+}
+
+.open-button:hover{
+ transform:translateY(-3px);
+ box-shadow:0 0 30px #d9b57470;
+}
+
+.open-hint{
+ font:10px 'Cinzel',serif;
+ letter-spacing:3px;
+ margin-top:15px;
+ color:var(--muted);
+}
+
+/* INVITATION HERO */
+
+.invitation{
+ display:none;
+ background:#260d1b;
+ animation:pageReveal 1.5s ease both;
+}
+
+.invitation.visible{display:block}
+
+@keyframes pageReveal{
+ from{opacity:0;transform:translateY(30px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.hero{
+ min-height:100svh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ text-align:center;
+ padding:90px 22px;
+ position:relative;
+ overflow:hidden;
+ background:
+ radial-gradient(ellipse at center,#603044 0%,#351326 55%,#1b0913 100%);
+}
+
+.hero:before{
+ content:"";
+ position:absolute;
+ inset:25px;
+ border:1px solid #d9b57444;
+ pointer-events:none;
+}
+
+.hero-flower{
+ font-size:25px;
+ color:var(--gold);
+ margin:24px 0;
+}
+
+.hero-title{
+ font:clamp(38px,9vw,65px) 'Italianno',cursive;
+ color:var(--gold2);
+ line-height:1.15;
+ text-shadow:0 3px 25px #e4c17c44;
+}
+
+.hero-subtitle{
+ font:italic 18px 'Cormorant Garamond',serif;
+ letter-spacing:2px;
+ color:#e9d4b9;
+ margin-top:10px;
+}
+
+.couple-names{
+ margin:40px 0 30px;
+}
+
+.couple-names .name{
+ display:block;
+ font:clamp(65px,14vw,105px) 'Great Vibes',cursive;
+ color:#f6db9d;
+ line-height:1.05;
+ text-shadow:0 5px 25px #d4a65c44;
+}
+
+.ampersand{
+ display:block;
+ font:35px 'Italianno',cursive;
+ color:#d9b574;
+ margin:5px 0;
+}
+
+.hero-date{
+ font:14px 'Cinzel',serif;
+ letter-spacing:5px;
+ color:var(--gold2);
+}
+
+.hero-note{
+ max-width:400px;
+ margin:25px auto 0;
+ font:italic 19px 'Cormorant Garamond',serif;
+ line-height:1.7;
+ color:#e6d3bb;
+}
+
+/* SECTIONS */
+
+.content-section{
+ padding:95px 22px;
+ text-align:center;
+ position:relative;
+}
+
+.content-section.light{
+ background:#f4e9d8;
+ color:#49283a;
+}
+
+.content-section.dark{
+ background:#2d1020;
+ color:var(--cream);
+}
+
+.section-title{
+ font:clamp(40px,8vw,57px) 'Italianno',cursive;
+ color:var(--gold);
+ margin-bottom:12px;
+}
+
+.light .section-title{color:#80503c}
+
+.section-intro{
+ font:italic 18px 'Cormorant Garamond',serif;
+ max-width:440px;
+ line-height:1.7;
+ margin:0 auto;
+}
+
+.section-eyebrow{
+ font:10px 'Cinzel',serif;
+ letter-spacing:4px;
+ margin-bottom:16px;
+ color:var(--gold);
+}
+
+.light .section-eyebrow{color:#987047}
+
+.ornament{
+ color:var(--gold);
+ font-size:22px;
+ margin:24px 0;
+}
+
+/* COUPLE */
+
+.couple-grid{
+ max-width:720px;
+ margin:45px auto 0;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:20px;
+}
+
+.person{
+ padding:30px 12px;
+ border:1px solid #d9b57455;
+ background:#ffffff08;
+}
+
+.person-photo{
+ height:220px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:linear-gradient(145deg,#70414b,#321325);
+ color:#e9c98e;
+ font:13px 'Cinzel',serif;
+ letter-spacing:2px;
+ margin-bottom:22px;
+}
+
+.person-name{
+ font:43px 'Great Vibes',cursive;
+ color:#f1d59d;
+}
+
+.person-role{
+ font:10px 'Cinzel',serif;
+ letter-spacing:3px;
+ color:var(--gold);
+ margin-top:10px;
+}
+
+/* COUNTDOWN */
+
+.countdown{
+ display:flex;
+ justify-content:center;
+ gap:12px;
+ flex-wrap:wrap;
+ margin:38px auto 0;
+}
+
+.time-box{
+ width:76px;
+ padding:17px 5px;
+ border:1px solid #d9b57488;
+ background:#ffffff08;
+}
+
+.time-box strong{
+ display:block;
+ font:27px 'Bodoni Moda',serif;
+ color:var(--gold2);
+}
+
+.time-box span{
+ font:9px 'Cinzel',serif;
+ letter-spacing:1px;
+ color:var(--muted);
+}
+
+/* EVENTS */
+
+.events{
+ max-width:660px;
+ margin:45px auto 0;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:17px;
+}
+
+.event-card{
+ border:1px solid #d9b57466;
+ padding:30px 16px;
+ background:linear-gradient(145deg,#ffffff0c,#ffffff02);
+}
+
+.event-icon{
+ font-size:27px;
+ color:var(--gold);
+ margin-bottom:14px;
+}
+
+.event-card h3{
+ font:27px 'Italianno',cursive;
+ color:var(--gold2);
+ margin-bottom:12px;
+}
+
+.event-card p{
+ font:italic 16px 'Cormorant Garamond',serif;
+ line-height:1.7;
+ color:#e6d3bd;
+}
+
+/* GALLERY */
+
+.gallery-grid{
+ max-width:760px;
+ margin:40px auto 0;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:14px;
+}
+
+.gallery-placeholder{
+ min-height:200px;
+ background:linear-gradient(145deg,#71424f,#351526);
+ border:1px solid #d9b57466;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ color:#edce92;
+ font:11px 'Cinzel',serif;
+ letter-spacing:2px;
+}
+
+.gallery-placeholder:first-child{
+ min-height:300px;
+ grid-row:span 2;
+}
+
+/* VENUE */
+
+.venue-card{
+ max-width:480px;
+ margin:35px auto 0;
+ border:1px solid #d9b57477;
+ padding:32px 20px;
+}
+
+.venue-card h3{
+ font:35px 'Italianno',cursive;
+ color:var(--gold2);
+ margin-bottom:12px;
+}
+
+.map-link{
+ display:inline-block;
+ margin-top:22px;
+ padding:12px 22px;
+ border:1px solid var(--gold);
+ color:var(--gold2);
+ text-decoration:none;
+ font:10px 'Cinzel',serif;
+ letter-spacing:2px;
+}
+
+/* RSVP */
+
+.rsvp-form{
+ max-width:430px;
+ margin:35px auto 0;
+ display:grid;
+ gap:15px;
+}
+
+.rsvp-form input,.rsvp-form select{
+ width:100%;
+ padding:14px;
+ background:#ffffff0a;
+ border:1px solid #d9b57477;
+ color:#fff1d5;
+ font:16px 'Cormorant Garamond',serif;
+ outline:none;
+}
+
+.rsvp-form select option{color:#26101c}
+
+.rsvp-form button{
+ padding:15px;
+ background:#a67a4b;
+ color:#1d0b13;
+ border:0;
+ font:11px 'Cinzel',serif;
+ letter-spacing:2px;
+}
+
+/* FOOTER */
+
+.footer{
+ padding:75px 20px;
+ text-align:center;
+ background:#170813;
+}
+
+.footer-names{
+ font:55px 'Great Vibes',cursive;
+ color:var(--gold2);
+ margin:20px 0;
+}
+
+.footer p{
+ font:italic 17px 'Cormorant Garamond',serif;
+ color:var(--muted);
+ line-height:1.7;
+}
+
+/* PETALS + MOTION */
+
+.petal{
+ position:fixed;
+ top:-30px;
+ z-index:60;
+ pointer-events:none;
+ color:#e5a5a9;
+ text-shadow:0 0 8px #e9b5a6;
+ animation:fall linear forwards;
+}
+
+@keyframes fall{
+ to{
+  transform:translate(var(--drift),110vh) rotate(650deg);
+  opacity:.1;
+ }
+}
+
+.reveal{
+ opacity:0;
+ transform:translateY(35px);
+ transition:opacity 1s ease,transform 1s ease;
+}
+
+.reveal.in-view{
+ opacity:1;
+ transform:translateY(0);
+}
+
+.music-button{
+ position:fixed;
+ right:22px;
+ bottom:24px;
+ z-index:70;
+ width:45px;
+ height:45px;
+ border-radius:50%;
+ border:1px solid var(--gold);
+ color:var(--gold2);
+ background:#381628;
+ font-size:19px;
+}
+
+@media(max-width:550px){
+ .temple{height:430px}
+ .couple-grid,.events{grid-template-columns:1fr}
+ .person-photo{height:250px}
+ .content-section{padding:75px 18px}
+ .gallery-placeholder{min-height:165px}
+ .gallery-placeholder:first-child{min-height:240px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="page-border"></div>
+
+<!-- OPENING -->
+<section class="opening" id="opening">
+
+ <div class="opening-top eyebrow">॥ श्री राधे ॥</div>
+
+ <div class="temple" id="temple">
+  <div class="temple-inner">
+
+   <div class="temple-light"></div>
+
+   <div class="deity">
+    <div class="om">ॐ</div>
+    <h2>श्री राधा कृष्ण</h2>
+    <p>
+     राधे राधे<br>
+     श्री राधा कृष्ण की असीम कृपा से<br>
+     एक पावन मिलन का शुभारंभ
+    </p>
+    <div class="lotus">❀</div>
+   </div>
+
+   <div class="door left-door">
+    <div class="handle"></div>
+   </div>
+   <div class="door right-door">
+    <div class="handle"></div>
+   </div>
+
+  </div>
+ </div>
+
+ <button class="open-button" onclick="openInvitation()">
+  OPEN INVITATION
+ </button>
+
+ <div class="open-hint">✦ A DIVINE CELEBRATION OF LOVE ✦</div>
+
+</section>
+
+<!-- MAIN WEBSITE -->
+<main class="invitation" id="invitation">
+
+ <!-- HERO -->
+ <section class="hero">
+  <div class="eyebrow">WITH THE BLESSINGS OF RADHA KRISHNA</div>
+
+  <div class="hero-flower">✧ ❀ ✧</div>
+
+  <h1 class="hero-title">Wedding Invitation</h1>
+
+  <p class="hero-subtitle">Two souls · One beautiful journey</p>
+
+  <div class="couple-names">
+   <span class="name">Sandhya</span>
+   <span class="ampersand">&</span>
+   <span class="name">Anshul</span>
+  </div>
+
+  <div class="gold-line"></div>
+
+  <div class="hero-date">10 · FEBRUARY · 2027</div>
+
+  <p class="hero-note">
+   With hearts full of joy and gratitude,
+   we invite you to celebrate the beginning
+   of our forever.
+  </p>
+
+  <div class="hero-flower">❀</div>
+ </section>
+
+ <!-- COUPLE -->
+ <section class="content-section dark reveal">
+  <div class="section-eyebrow">THE BRIDE & THE GROOM</div>
+  <h2 class="section-title">A Beautiful Beginning</h2>
+  <p class="section-intro">
+   Two hearts, one destiny, and a lifetime
+   of beautiful memories waiting to be made.
+  </p>
+
+  <div class="couple-grid">
+
+   <div class="person">
+    <div class="person-photo">BRIDE PHOTO</div>
+    <div class="person-name">Sandhya</div>
+    <div class="person-role">THE BRIDE</div>
+   </div>
+
+   <div class="person">
+    <div class="person-photo">GROOM PHOTO</div>
+    <div class="person-name">Anshul</div>
+    <div class="person-role">THE GROOM</div>
+   </div>
+
+  </div>
+ </section>
+
+ <!-- COUNTDOWN -->
+ <section class="content-section light reveal">
+  <div class="section-eyebrow">THE BIG DAY</div>
+  <h2 class="section-title">Counting Every Moment</h2>
+
+  <p class="section-intro">
+   The wait for a day filled with love,
+   laughter and blessings.
+  </p>
+
+  <div class="countdown">
+   <div class="time-box">
+    <strong id="days">0</strong><span>DAYS</span>
+   </div>
+   <div class="time-box">
+    <strong id="hours">0</strong><span>HOURS</span>
+   </div>
+   <div class="time-box">
+    <strong id="minutes">0</strong><span>MINUTES</span>
+   </div>
+   <div class="time-box">
+    <strong id="seconds">0</strong><span>SECONDS</span>
+   </div>
+  </div>
+ </section>
+
+ <!-- EVENTS -->
+ <section class="content-section dark reveal">
+  <div class="section-eyebrow">CELEBRATE WITH US</div>
+  <h2 class="section-title">Wedding Celebrations</h2>
+  <p class="section-intro">
+   Beautiful moments, joyful traditions
+   and celebrations of togetherness.
+  </p>
+
+  <div class="events">
+
+   <div class="event-card">
+    <div class="event-icon">❀</div>
+    <h3>Haldi Ceremony</h3>
+    <p>Date & time<br>To be announced</p>
+   </div>
+
+   <div class="event-card">
+    <div class="event-icon">✧</div>
+    <h3>Mehendi Ceremony</h3>
+    <p>Date & time<br>To be announced</p>
+   </div>
+
+   <div class="event-card">
+    <div class="event-icon">♫</div>
+    <h3>Sangeet Night</h3>
+    <p>Date & time<br>To be announced</p>
+   </div>
+
+   <div class="event-card">
+    <div class="event-icon">♡</div>
+    <h3>Wedding</h3>
+    <p>10 February 2027<br>Time to be announced</p>
+   </div>
+
+  </div>
+ </section>
+
+ <!-- GALLERY -->
+ <section class="content-section light reveal">
+  <div class="section-eyebrow">OUR MEMORIES</div>
+  <h2 class="section-title">Moments of Love</h2>
+  <p class="section-intro">
+   Every picture tells a beautiful story.
+  </p>
+
+  <div class="gallery-grid">
+   <div class="gallery-placeholder">PHOTO 01</div>
+   <div class="gallery-placeholder">PHOTO 02</div>
+   <div class="gallery-placeholder">PHOTO 03</div>
+   <div class="gallery-placeholder">PHOTO 04</div>
+  </div>
+ </section>
+
+ <!-- VENUE -->
+ <section class="content-section dark reveal">
+  <div class="section-eyebrow">JOIN OUR CELEBRATION</div>
+  <h2 class="section-title">The Wedding Venue</h2>
+
+  <div class="venue-card">
+   <h3>Wedding Destination</h3>
+   <p>Venue details coming soon</p>
+   <p style="margin-top:12px">10 February 2027</p>
+
+   <a class="map-link"
+      href="https://www.google.com/maps/search/?api=1&query=Wedding+Venue"
+      target="_blank" rel="noopener">
+      VIEW LOCATION
+   </a>
+  </div>
+ </section>
+
+ <!-- RSVP -->
+ <section class="content-section light reveal">
+  <div class="section-eyebrow">WE WOULD LOVE TO SEE YOU</div>
+  <h2 class="section-title">Kindly Respond</h2>
+  <p class="section-intro">
+   Your presence would make our day
+   even more special.
+  </p>
+
+  <form class="rsvp-form" onsubmit="sendRSVP(event)">
+   <input id="guestName" type="text"
+          placeholder="Your name" required>
+
+   <select id="attendance" required>
+    <option value="">Will you attend?</option>
+    <option value="Joyfully accepts">Joyfully accepts</option>
+    <option value="Regretfully declines">Regretfully declines</option>
+   </select>
+
+   <select id="guestCount">
+    <option value="1">1 Guest</option>
+    <option value="2">2 Guests</option>
+    <option value="3">3 Guests</option>
+    <option value="4">4 Guests</option>
+    <option value="5">5 Guests</option>
+   </select>
+
+   <button type="submit">SEND RSVP ON WHATSAPP</button>
+  </form>
+ </section>
+
+ <!-- FOOTER -->
+ <footer class="footer">
+  <div class="eyebrow">BLESSED BY RADHA KRISHNA</div>
+
+  <div class="footer-names">Sandhya & Anshul</div>
+
+  <p>
+   May your blessings make our journey
+   more beautiful.<br>
+   We cannot wait to celebrate with you.
+  </p>
+
+  <div class="ornament">✧ ❀ ✧</div>
+  <div class="eyebrow">॥ राधे राधे ॥</div>
+ </footer>
+
+</main>
+
+<button class="music-button" onclick="toggleMusic()" aria-label="Music control">
+ ♫
+</button>
+
+<audio id="bgMusic" loop></audio>
+
+<script>
+function openInvitation(){
+ const opening=document.getElementById('opening');
+ const invitation=document.getElementById('invitation');
+
+ opening.classList.add('opened');
+
+ setTimeout(()=>{
+  invitation.classList.add('visible');
+  invitation.scrollIntoView({behavior:'smooth'});
+ },1700);
+}
+
+// COUNTDOWN
+function updateCountdown(){
+ const target=new Date('2027-02-10T00:00:00+05:30').getTime();
+ const now=Date.now();
+ const difference=Math.max(0,target-now);
+
+ const values={
+  days:Math.floor(difference/86400000),
+  hours:Math.floor(difference/3600000)%24,
+  minutes:Math.floor(difference/60000)%60,
+  seconds:Math.floor(difference/1000)%60
+ };
+
+ Object.keys(values).forEach(id=>{
+  document.getElementById(id).textContent=values[id];
+ });
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// SCROLL REVEAL
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('in-view');
+  }
+ });
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(element=>{
+ observer.observe(element);
+});
+
+// FALLING PETALS
+function createPetal(){
+ const petal=document.createElement('div');
+ petal.className='petal';
+ petal.textContent=['✿','❀','✽','❋'][Math.floor(Math.random()*4)];
+
+ petal.style.left=Math.random()*100+'vw';
+ petal.style.fontSize=(12+Math.random()*12)+'px';
+ petal.style.setProperty('--drift',(Math.random()*160-80)+'px');
+ petal.style.animationDuration=(8+Math.random()*7)+'s';
+
+ document.body.appendChild(petal);
+ setTimeout(()=>petal.remove(),16000);
+}
+setInterval(createPetal,850);
+
+// RSVP
+function sendRSVP(event){
+ event.preventDefault();
+
+ const name=document.getElementById('guestName').value.trim();
+ const attendance=document.getElementById('attendance').value;
+ const count=document.getElementById('guestCount').value;
+
+ const message=
+  'Wedding RSVP - Sandhya & Anshul%0A'+
+  'Guest: '+encodeURIComponent(name)+'%0A'+
+  'Response: '+encodeURIComponent(attendance)+'%0A'+
+  'Guests: '+count;
+
+ // Replace this number with the host's WhatsApp number.
+ const phone='91XXXXXXXXXX';
+
+ if(phone.includes('X')){
+  alert('RSVP WhatsApp number abhi set nahi hua hai.');
+  return;
+ }
+
+ window.open('https://wa.me/'+phone+'?text='+message,'_blank');
+}
+
+// MUSIC PLACEHOLDER
+function toggleMusic(){
+ const music=document.getElementById('bgMusic');
+
+ if(!music.src){
+  alert('Background music file abhi add nahi hui hai.');
+  return;
+ }
+
+ if(music.paused){
+  music.play();
+ }else{
+  music.pause();
+ }
+}
+</script>
+
+</body>
+</html>
