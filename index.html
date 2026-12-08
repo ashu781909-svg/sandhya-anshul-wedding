@@ -479,13 +479,13 @@ button{font-family:inherit;cursor:pointer}
 .time-box strong{
  display:block;
  font:27px 'Bodoni Moda',serif;
- color:var(--gold2);
+ color:#421629;
 }
 
 .time-box span{
  font:9px 'Cinzel',serif;
  letter-spacing:1px;
- color:var(--muted);
+ color:#421629;
 }
 
 /* EVENTS */
@@ -677,6 +677,137 @@ button{font-family:inherit;cursor:pointer}
  .gallery-placeholder{min-height:165px}
  .gallery-placeholder:first-child{min-height:240px}
 }
+
+ 
+/* SEND YOUR BLESSINGS */
+.blessings-section {
+  padding: 65px 20px;
+  background: #f8eddb;
+  color: #421629;
+  text-align: center;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.section-heading .eyebrow {
+  color: #9b7542;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.section-heading h2 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 12px 0;
+  color: #421629;
+}
+
+.section-heading p {
+  color: #795f50;
+  line-height: 1.7;
+}
+
+.blessing-form {
+  max-width: 550px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.blessing-form label {
+  color: #421629;
+  font-size: 14px;
+}
+
+.blessing-form input,
+.blessing-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #d9c4a5;
+  border-radius: 8px;
+  background: #fffaf2;
+  color: #421629;
+  font: inherit;
+  outline: none;
+}
+
+.blessing-form input:focus,
+.blessing-form textarea:focus {
+  border-color: #9b7542;
+}
+
+.blessing-form button {
+  padding: 16px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #421629;
+  color: #f8eddb;
+  font: inherit;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.blessings-wall {
+  max-width: 850px;
+  margin: 65px auto 0;
+}
+
+.blessings-wall h3 {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 30px;
+  color: #421629;
+}
+
+.blessings-wall > p {
+  color: #795f50;
+}
+
+#blessingsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.blessing-card {
+  padding: 22px;
+  border: 1px solid #dfcba9;
+  border-radius: 10px;
+  background: #fffaf2;
+}
+
+.blessing-card h4 {
+  margin: 0 0 10px;
+  color: #421629;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 20px;
+}
+
+.blessing-card p {
+  margin: 0;
+  color: #795f50;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.blessings-loading {
+  color: #795f50;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .blessings-section {
+    padding: 45px 16px;
+  }
+}
+ 
 </style>
 </head>
 
@@ -684,44 +815,47 @@ button{font-family:inherit;cursor:pointer}
 
 <div class="page-border"></div>
 
+
 <!-- OPENING -->
 <section class="opening" id="opening">
 
  <div class="opening-top eyebrow">॥ श्री राधे ॥</div>
 
- <div class="temple" id="temple">
-  <div class="temple-inner">
+ <div class="invitation-card" id="invitationCard"
+      onclick="openInvitation()">
 
-   <div class="temple-light"></div>
+  <div class="card-monogram">SA</div>
 
-   <div class="deity">
-    <div class="om">ॐ</div>
-    <h2>श्री राधा कृष्ण</h2>
-    <p>
-     राधे राधे<br>
-     श्री राधा कृष्ण की असीम कृपा से<br>
-     एक पावन मिलन का शुभारंभ
-    </p>
-    <div class="lotus">❀</div>
-   </div>
+  <div class="card-divider"></div>
 
-   <div class="door left-door">
-    <div class="handle"></div>
-   </div>
-   <div class="door right-door">
-    <div class="handle"></div>
-   </div>
-
+  <div style="font:12px 'Cinzel',serif;letter-spacing:3px;color:#f5dfad">
+   THE WEDDING INVITATION
   </div>
+
+  <div class="card-divider"></div>
+
+  <div class="card-names">Sandhya</div>
+
+  <div class="card-ampersand">&</div>
+
+  <div class="card-names">Anshul</div>
+
+  <div class="card-divider"></div>
+
+  <div class="card-date">10 FEBRUARY 2027</div>
+
+  <div class="card-tap">✦ TAP TO OPEN ✦</div>
+
  </div>
 
- <button class="open-button" onclick="openInvitation()">
-  OPEN INVITATION
- </button>
+ <div class="open-hint">
+  A DIVINE CELEBRATION OF LOVE
+ </div>
 
- <div class="open-hint">✦ A DIVINE CELEBRATION OF LOVE ✦</div>
+ <div class="flower-burst" id="flowerBurst"></div>
 
 </section>
+
 
 <!-- MAIN WEBSITE -->
 <main class="invitation" id="invitation">
@@ -880,37 +1014,42 @@ button{font-family:inherit;cursor:pointer}
   </div>
  </section>
 
- <!-- RSVP -->
- <section class="content-section light reveal">
-  <div class="section-eyebrow">WE WOULD LOVE TO SEE YOU</div>
-  <h2 class="section-title">Kindly Respond</h2>
-  <p class="section-intro">
-   Your presence would make our day
-   even more special.
-  </p>
 
-  <form class="rsvp-form" onsubmit="sendRSVP(event)">
-   <input id="guestName" type="text"
-          placeholder="Your name" required>
+<!-- SEND YOUR BLESSINGS -->
+<section class="blessings-section" id="blessings">
 
-   <select id="attendance" required>
-    <option value="">Will you attend?</option>
-    <option value="Joyfully accepts">Joyfully accepts</option>
-    <option value="Regretfully declines">Regretfully declines</option>
-   </select>
+  <div class="section-heading">
+    <span class="eyebrow">A GIFT OF LOVE</span>
+    <h2>Send Your Blessings</h2>
+    <p>Your wishes will become a part of our beautiful memories.</p>
+  </div>
 
-   <select id="guestCount">
-    <option value="1">1 Guest</option>
-    <option value="2">2 Guests</option>
-    <option value="3">3 Guests</option>
-    <option value="4">4 Guests</option>
-    <option value="5">5 Guests</option>
-   </select>
+  <form id="blessingForm" class="blessing-form"
+        onsubmit="event.preventDefault()">
 
-   <button type="submit">SEND RSVP ON WHATSAPP</button>
+    <label for="guestName">Your Name</label>
+    <input type="text" id="guestName"
+           placeholder="Enter your name"
+           maxlength="50" required>
+
+    <label for="blessingMessage">Your Blessing</label>
+    <textarea id="blessingMessage"
+              placeholder="Write your love and blessings here..."
+              maxlength="500" rows="4" required></textarea>
+
+    <button type="submit">SEND YOUR BLESSINGS ✦</button>
   </form>
- </section>
 
+  <div class="blessings-wall">
+    <h3>Words of Love</h3>
+    <p>Every blessing makes this celebration more special.</p>
+
+    <div id="blessingsList">
+      <p class="blessings-loading">Loading blessings...</p>
+    </div>
+  </div>
+
+</section>
  <!-- FOOTER -->
  <footer class="footer">
   <div class="eyebrow">BLESSED BY RADHA KRISHNA</div>
@@ -997,30 +1136,9 @@ function createPetal(){
 }
 setInterval(createPetal,850);
 
-// RSVP
-function sendRSVP(event){
- event.preventDefault();
 
- const name=document.getElementById('guestName').value.trim();
- const attendance=document.getElementById('attendance').value;
- const count=document.getElementById('guestCount').value;
 
- const message=
-  'Wedding RSVP - Sandhya & Anshul%0A'+
-  'Guest: '+encodeURIComponent(name)+'%0A'+
-  'Response: '+encodeURIComponent(attendance)+'%0A'+
-  'Guests: '+count;
 
- // Replace this number with the host's WhatsApp number.
- const phone='91XXXXXXXXXX';
-
- if(phone.includes('X')){
-  alert('RSVP WhatsApp number abhi set nahi hua hai.');
-  return;
- }
-
- window.open('https://wa.me/'+phone+'?text='+message,'_blank');
-}
 
 // MUSIC PLACEHOLDER
 function toggleMusic(){
