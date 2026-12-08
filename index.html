@@ -1072,12 +1072,16 @@ button{font-family:inherit;cursor:pointer}
  ♫
 </button>
 
-<audio id="bgMusic" loop></audio>
+<audio id="bgMusic" loop preload="auto">
+  <source src="Non Stop Best Krishna Flute Music Krishna Songs Bhakti Song Relaxing Music Krishna Flute (1).mp3" type="audio/mpeg">
+</audio>
 
 <script>
 function openInvitation(){
  const opening=document.getElementById('opening');
  const invitation=document.getElementById('invitation');
+  const music=document.getElementById('bgMusic');
+ music.play().catch(()=>{});
 
  opening.classList.add('opened');
 
