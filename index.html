@@ -815,6 +815,76 @@ button{font-family:inherit;cursor:pointer}
   font-style: italic;
   font-weight: 500;
 }
+ /* DIVINE CHAUPAI REVEAL */
+
+.chaupai-section {
+  min-height: 75svh;
+  padding: 90px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at center, #67364a 0%, #351426 65%, #1b0913 100%);
+}
+
+.chaupai-section::before {
+  content: "राधे कृष्ण";
+  position: absolute;
+  z-index: -1;
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: clamp(65px, 15vw, 125px);
+  color: #f5dfad;
+  opacity: 0.045;
+  white-space: nowrap;
+}
+
+.chaupai-ornament {
+  color: var(--gold);
+  font-size: 27px;
+  margin-bottom: 28px;
+}
+
+.chaupai-text {
+  max-width: 650px;
+  font-family: 'Tiro Devanagari Hindi', serif;
+  font-size: clamp(21px, 4.5vw, 30px);
+  line-height: 2.1;
+  color: #f5dfad;
+  text-shadow: 0 2px 20px #d9b57433;
+}
+
+.chaupai-divider {
+  width: 100px;
+  height: 1px;
+  margin: 30px auto;
+  background: linear-gradient(90deg, transparent, #d9b574, transparent);
+}
+
+.chaupai-caption {
+  font: 11px 'Cinzel', serif;
+  letter-spacing: 3px;
+  color: #d9b574;
+}
+
+.chaupai-content {
+  animation: chaupaiReveal 2s ease both;
+}
+
+@keyframes chaupaiReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 </style>
 </head>
 
@@ -866,7 +936,43 @@ button{font-family:inherit;cursor:pointer}
 
 <!-- MAIN WEBSITE -->
 <main class="invitation" id="invitation">
+<!-- MAIN WEBSITE -->
+<main class="invitation" id="invitation">
 
+ <!-- DIVINE CHAUPAI -->
+ <section class="chaupai-section">
+
+  <div class="chaupai-content">
+
+   <div class="chaupai-ornament">✧ ❀ ✧</div>
+
+   <div class="chaupai-caption">
+    श्री राधा रानी के श्री चरणों में
+   </div>
+
+   <div class="chaupai-divider"></div>
+
+   <p class="chaupai-text">
+    जो कछु कियो सो लाड़ली,<br>
+    लाड़ली करे सो होय ।<br>
+    लाड़ली करे सो होयगो,<br>
+    निर्भय होय के सोय ॥
+   </p>
+
+   <div class="chaupai-divider"></div>
+
+   <div class="chaupai-ornament">❀</div>
+
+   <div class="chaupai-caption">
+    ॥ राधे राधे ॥
+   </div>
+
+  </div>
+
+ </section>
+
+ <!-- HERO -->
+ <section class="hero">
  <!-- HERO -->
  <section class="hero">
   <div class="eyebrow">WITH THE BLESSINGS OF RADHA KRISHNA</div>
