@@ -1320,6 +1320,94 @@ function toggleMusic(){
  }
 }
 
+// GOOGLE SHEETS - WEDDING BLESSINGS
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbxGWKP37tTYzHmfP3_AHWvR5dJ85W1XjeWZy_Tq-z7ApbtAP5-_VA0EZGGpUtIP6CbApw/exec";
+
+// LOAD ALL BLESSINGS
+function loadBlessings() {
+  const script = document.createElement("script");
+  script.src = SHEET_URL + "?callback=receiveBlessings&t=" + Date.now();
+
+  script.onerror = function () {
+    document.getElementById("blessingsList").textContent =
+      "Blessings load nahi ho paayi. Please refresh.";
+  };
+
+  document.body.appendChild(script);
+}
+
+window.receiveBlessings = function (data) {
+  const list = document.getElementById("blessingsList");
+  list.innerHTML = "";
+
+  if (!data || data.length === 0) {
+    list.textContent = "Be the first to send your blessings!";
+    return;
+  }
+
+  data.reverse().forEach(item => {
+    const card = document.createElement("div");
+    card.className = "blessing-card";
+
+    const name = document.createElement("h4");
+    name.textContent = item.name;
+
+    const message = document.createElement("p");
+    message.textContent = item.blessing;
+
+    card.appendChild(name);
+    card.appendChild(message);
+    list.appendChild(card);
+  });
+};
+
+// SUBMIT BLESSING
+document.getElementById("blessingForm").addEventListener("submit", async function (event) {
+  event.preventDefault();
+
+  const nameInput = document.getElementById("guestName");
+  const messageInput = document.getElementById("blessingMessage");
+  const button = this.querySelector("button[type='submit']");
+
+  const name = nameInput.value.trim();
+  const blessing = messageInput.value.trim();
+
+  if (!name || !blessing) return;
+
+  button.disabled = true;
+  button.textContent = "SENDING...";
+
+  try {
+    await fetch(SHEET_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {
+        "Content-Type": "text/plain;charset=utf-8"
+      },
+      body: JSON.stringify({ name, blessing })
+    });
+
+    nameInput.value = "";
+    messageInput.value = "";
+
+    button.textContent = "SENT WITH LOVE ♥";
+
+    setTimeout(() => {
+      loadBlessings();
+      button.disabled = false;
+      button.textContent = "SEND YOUR BLESSINGS ✦";
+    }, 2000);
+
+  } catch (error) {
+    button.disabled = false;
+    button.textContent = "SEND YOUR BLESSINGS ✦";
+    alert("Please try again.");
+  }
+});
+
+// LOAD ON PAGE OPEN
+loadBlessings();
+
 </script>
 
 </body>
