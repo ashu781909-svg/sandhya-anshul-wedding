@@ -1345,7 +1345,7 @@ window.receiveBlessings = function (data) {
     return;
   }
 
-  data.reverse().forEach(item => {
+  data.forEach(item => {
     const card = document.createElement("div");
     card.className = "blessing-card";
 
