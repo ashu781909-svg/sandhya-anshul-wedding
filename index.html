@@ -1151,21 +1151,26 @@ setInterval(createPetal,850);
 
 
 
-// MUSIC PLACEHOLDER
-function toggleMusic(){
- const music=document.getElementById('bgMusic');
 
- if(!music.src){
-  alert('Background music file abhi add nahi hui hai.');
+// MUSIC CONTROL
+function toggleMusic(){
+ const music = document.getElementById('bgMusic');
+ const source = music.querySelector('source');
+
+ if(!source || !source.getAttribute('src')){
+  alert('Background music file nahi mili.');
   return;
  }
 
  if(music.paused){
-  music.play();
+  music.play().catch(()=>{
+   alert('Music play nahi ho pa raha. Audio file ka path check karna hoga.');
+  });
  }else{
   music.pause();
  }
 }
+
 </script>
 
 </body>
